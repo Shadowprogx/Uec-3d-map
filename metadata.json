@@ -1,0 +1,6 @@
+{
+  "name": "مجمع UEC ثلاثي الأبعاد - واقعي",
+  "description": "مجسم ثلاثي الأبعاد تفاعلي لمجمع مباني UEC بالصور الجوية والواجهات المعمارية التفصيلية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
